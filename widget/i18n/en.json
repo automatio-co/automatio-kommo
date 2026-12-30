@@ -1,0 +1,11 @@
+{
+  "widget": {
+    "name": "Card research by Automatio",
+    "short_description": "Ask about a lead, read the answer in its card",
+    "description": "Ask about a lead, a contact or a company without leaving its card. Automatio researches the question on the web and answers in the card, with the address of every page it used. One click keeps the answer as a note.<br><br><b>Set up</b><br>1. Make an account at <a href=\"https://automatio.ai\" target=\"_blank\" referrerpolicy=\"no-referrer\">automatio.ai</a>. It starts with 1,000 free credits, no card needed. Paid plans start at $18 a month.<br>2. Make an API key under <a href=\"https://automatio.ai/integrations?tab=api-keys\" target=\"_blank\" referrerpolicy=\"no-referrer\">Integrations, API keys</a>. Tick \"Agent runs\", limit the key to \"Web &amp; SEO\" and \"Browser\", and give it a spend budget.<br>3. Paste the key below and press Save. Everybody in this workspace then asks with this key.<br><br><b>Use</b><br>Open a lead, a contact or a company. In the column on the right, open Automatio, write a question and press Ask Automatio. A longer question takes a few minutes. You can go on working and read the answer later.<br><br><b>What leaves Kommo</b><br>Your question and, when \"Include this card\" is ticked, the name, the text fields and the company of the card. Phone numbers and email addresses of the card's own fields stay here.<br><br><b>Turn off</b><br>Press Uninstall in this window. Notes you have saved stay.<br><br><b>Help</b><br>Write to <a href=\"mailto:support@automatio.ai\" target=\"_blank\" referrerpolicy=\"no-referrer\">support@automatio.ai</a>. <a href=\"https://automatio.ai/privacy\" target=\"_blank\" referrerpolicy=\"no-referrer\">Privacy policy</a> of Automatio OÜ.",
+    "tour_description": "Ask about a lead, a contact or a company. Automatio researches it on the web and answers in the card, with the pages it used. Keep the answer as a note with one click. Free to start with 1,000 credits, no card. Paid plans from $18 a month. Works with leads, contacts, companies and notes."
+  },
+  "settings": {
+    "api_key": "Automatio API key"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "widget": {
+    "name": "widget.name",
+    "description": "widget.description",
+    "short_description": "widget.short_description",
+    "version": "1.0.2",
+    "interface_version": 2,
+    "init_once": false,
+    "locale": ["en"],
+    "installation": true,
+    "support": {
+      "link": "https://github.com/automatio-co/automatio-kommo",
+      "email": "support@automatio.ai"
+    }
+  },
+  "locations": ["lcard-1", "ccard-1", "comcard-1", "settings"],
+  "tour": {
+    "is_tour": true,
+    "tour_images": {
+      "en": ["/images/tour_1_en.png", "/images/tour_2_en.png", "/images/tour_3_en.png"]
+    },
+    "tour_description": "widget.tour_description"
+  },
+  "settings": {
+    "api_key": {
+      "name": "settings.api_key",
+      "type": "pass",
+      "required": true
+    }
+  }
+}

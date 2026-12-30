@@ -1,0 +1,15 @@
+{
+  "name": "automatio-kommo",
+  "version": "1.0.2",
+  "private": true,
+  "description": "Automatio on the cards of Kommo: ask about a lead, a contact or a company and keep the answer as a note",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/build.mjs && node --test tests/"
+  },
+  "devDependencies": {
+    "jsdom": "~26.1.0"
+  }
+}
