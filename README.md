@@ -34,6 +34,10 @@ npm test
 
 `npm test` builds `dist/widget.zip` first. The script is not minified. The parts are in `src/`, and `tools/build.mjs` puts them into one `script.js`, as Kommo expects it.
 
+## Turn off
+
+Uninstall the widget in the same window. Kommo keeps the settings of a widget you uninstall, so delete the key in Automatio too, or set another one. Notes you have saved stay.
+
 ## Help
 
 support@automatio.ai or an issue in this repository. MIT licence.
